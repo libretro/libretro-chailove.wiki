@@ -1,3 +1,4 @@
-This is the ChaiLove Wiki. It provides some random non-documentation and writings about ChaiLove.
+The following are some resources...
 
+- [ChaiScript API Documentation](https://raw.githack.com/libretro/libretro-chailove/docs/index.html)
 - [Framework Comparison](Framework-Comparision)
